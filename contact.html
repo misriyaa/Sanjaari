@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Contact Sanjaari to plan your custom Bali trip. Reach our Ubud travel desk for adventure, culture, relaxation, and private itineraries.">
+  <title>Contact Us — Sanjaari</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a href="index.html" class="brand-logo">Sanjaari</a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="primary-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="primary-menu">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="pricing.html">Pricing</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+              Visit
+              <svg class="dropdown-chevron" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2.25 4.5L6 8.25L9.75 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu" aria-label="Visit Bali experiences">
+              <li><a class="dropdown-item" href="adventure.html">Adventure <span>Wild &amp; active</span></a></li>
+              <li><a class="dropdown-item" href="culture.html">Culture <span>Sacred &amp; timeless</span></a></li>
+              <li><a class="dropdown-item" href="relaxation.html">Relaxation <span>Calm &amp; restorative</span></a>
+              </li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="about.html">About Us</a></li>
+          <li><a class="nav-link is-active" href="contact.html">Contact</a></li>
+          <li><a class="nav-cta" href="#trip-form">Plan Trip</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="page-hero page-hero-compact" style="background-image: url('assets/images/relax-hero.jpg');">
+      <div class="container">
+        <div class="hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="breadcrumb-sep">/</span>
+            <span aria-current="page">Contact</span>
+          </nav>
+          <p class="hero-kicker">Start Your Journey</p>
+          <h1 class="hero-title">Contact Us</h1>
+          <p class="hero-lead">Tell us how you dream of spending your days in Bali — we will take care of the rest.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Split -->
+    <section class="contact-section" id="trip-form">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left Info -->
+          <div class="contact-info">
+            <p class="eyebrow">We Reply Within 24 Hours</p>
+            <h2>Plan With Our<br>Bali Desk</h2>
+            <p>
+              Whether you already know which package fits or want a completely custom route across highlands, temples,
+              and coast, write to us anytime.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <strong>Email</strong>
+                <a href="mailto:info@sanjaari.com">info@sanjaari.com</a>
+              </div>
+              <div class="contact-detail-item">
+                <strong>Phone &amp; WhatsApp</strong>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+              <div class="contact-detail-item">
+                <strong>Office Hours</strong>
+                <span>Monday – Sunday, 9:00 AM – 8:00 PM (WITA)</span>
+              </div>
+              <div class="contact-detail-item">
+                <strong>Studio Address</strong>
+                <span>Jalan Hanoman No. 42, Ubud, Gianyar, Bali 80571, Indonesia</span>
+              </div>
+            </div>
+
+            <div class="location-card">
+              <div class="location-card-grid" aria-hidden="true"></div>
+              <div class="location-card-content">
+                <div class="location-coords">8.5069° S · 115.2625° E</div>
+                <h3>Ubud, Bali</h3>
+                <p>Drop by for a cup of Balinese coffee and sketch your route with our local hosts.</p>
+                <a href="https://maps.google.com/?q=Ubud,Bali,Indonesia" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-light btn-sm">Open in Maps ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form -->
+          <div class="contact-card">
+            <form class="js-inquiry-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="firstName">First Name*</label>
+                  <input id="firstName" name="firstName" type="text" placeholder="Your first name" autocomplete="given-name" required>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="lastName">Last Name</label>
+                  <input id="lastName" name="lastName" type="text" placeholder="Your last name" autocomplete="family-name">
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-grid" style="margin-top: 1.15rem;">
+                <div class="form-field">
+                  <label for="email">Email Address*</label>
+                  <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="phone">Phone (Optional)</label>
+                  <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel">
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-grid" style="margin-top: 1.15rem;">
+                <div class="form-field">
+                  <label for="package">Package Interest</label>
+                  <select id="package" name="package">
+                    <option value="">Choose an experience</option>
+                    <option value="Adventure in Bali">Adventure in Bali (From $569)</option>
+                    <option value="Culture in Bali">Culture in Bali (From $489)</option>
+                    <option value="Relax in Bali">Relax in Bali (From $649)</option>
+                    <option value="Complete Bali Odyssey">Complete Bali Odyssey (From $1,290)</option>
+                    <option value="Custom Itinerary">Custom Itinerary</option>
+                  </select>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="guests">Travelers</label>
+                  <select id="guests" name="guests">
+                    <option value="1">1 Traveler (Solo)</option>
+                    <option value="2" selected>2 Travelers</option>
+                    <option value="3-4">3 – 4 Travelers</option>
+                    <option value="5-8">5 – 8 Travelers</option>
+                    <option value="9+">9+ Private Group</option>
+                  </select>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-field" style="margin-top: 1.15rem;">
+                <label for="travelDate">Preferred Travel Month</label>
+                <input id="travelDate" name="travelDate" type="month">
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Message*</label>
+                <textarea id="message" name="message"
+                  placeholder="Share your dream itinerary, dietary preferences, pace, or any questions..."
+                  required></textarea>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-dark" style="width: 100%;">Send Trip Inquiry</button>
+              <div class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Helpful Info Band -->
+    <section class="section-mist">
+      <div class="container">
+        <div class="info-grid">
+          <div class="info-item reveal">
+            <div class="info-item-label">Step 01</div>
+            <div class="info-item-value">Share Dates</div>
+            <p>Send us your preferred month, group size, and mood.</p>
+          </div>
+          <div class="info-item reveal">
+            <div class="info-item-label">Step 02</div>
+            <div class="info-item-value">Custom Sketch</div>
+            <p>Receive a day-by-day proposal with transparent pricing.</p>
+          </div>
+          <div class="info-item reveal">
+            <div class="info-item-label">Step 03</div>
+            <div class="info-item-value">Refine Together</div>
+            <p>Adjust stays, pace, or workshops until every day feels right.</p>
+          </div>
+          <div class="info-item reveal">
+            <div class="info-item-label">Step 04</div>
+            <div class="info-item-value">Arrive &amp; Enjoy</div>
+            <p>Our local host meets you at DPS — zero stress from minute one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">Sanjaari</a>
+          <p>
+            Discover unforgettable journeys in Bali. From misty mountain roads and sacred temples to serene coastal
+            sanctuaries, we help you create memories that last forever.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="adventure.html">Adventure in Bali</a></li>
+            <li><a href="culture.html">Culture &amp; Heritage</a></li>
+            <li><a href="relaxation.html">Relaxation &amp; Spa</a></li>
+            <li><a href="pricing.html">All Packages</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact-list">
+          <h3>Contact</h3>
+          <p><a href="mailto:info@sanjaari.com">info@sanjaari.com</a></p>
+          <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+          <p>Jalan Hanoman, Ubud<br>Bali, Indonesia</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Sanjaari. All Rights Reserved.</p>
+        <a href="#main-content" class="back-to-top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
